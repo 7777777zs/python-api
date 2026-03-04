@@ -1,0 +1,166 @@
+% -------------------------
+% Resume in Latex (same template as your old resume)
+% -------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins (same as your old file)
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+% -------------------------
+% Custom commands (same as your old file)
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\begin{document}
+% ---------- HEADING ----------
+\begin{center}
+    {\Huge \scshape Xinjie Ye} \\ \vspace{1pt}
+    \small \raisebox{-0.2\height}\ Edmonton, AB $|$
+    \small \raisebox{-0.1\height}\ +1 (587) 873 6828 $|$
+    \href{mailto:xye1@ualberta.ca}{\raisebox{-0.2\height}\underline{xye1@ualberta.ca}} $|$
+    \href{https://www.linkedin.com/in/xinjie-ye-22b79395/}{\raisebox{-0.2\height}\underline{LinkedIn}}
+    \vspace{-8pt}
+\end{center}
+% ---------- TECHNICAL SKILLS ----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages \& Frameworks}{: Java, Python, C/C++, C\#, JavaScript, Dart, Go, Julia, MATLAB, PHP, React, Node.js, Django, Flask, Flutter} \\
+     \textbf{Data \& Cloud Technologies}{: PostgreSQL, MongoDB, SQL, Firebase, Google Cloud Platform, AWS, Docker, GitHub} \\
+     \textbf{Development Tools}{: Git, Linux, Android Studio, VSCode, Cursor, Postman, Unity, LaTeX, Nginx, Agile, Autodesk} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+% ---------- EDUCATION ----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Alberta}{Edmonton, AB}
+      {Bachelor of Science in Computer Science}{September 2021 -- August 2025}
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+% ---------- EXPERIENCE ----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {deenSTRONG Foundation}{Calgary, AB}
+      {Software Developer Intern}{May 2024 -- August 2024}
+      \resumeItemListStart
+        \resumeItem{Developed key backend features for a health and wellness mobile application using \textbf{Go} and \textbf{PostgreSQL}, enabling users to receive personalized advice.}
+        \resumeItem{Engineered and integrated a \textbf{ChatGPT API} solution to deliver personalized diet and exercise recommendations, enhancing engagement and content customization.}
+        \resumeItem{Contributed to the development and deployment of a web application showcasing a cryptocurrency whitepaper using \textbf{AWS} and \textbf{WordPress}.}
+        \resumeItem{Assisted in testing and debugging to ensure a high-quality user experience.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {C2 Conscious Customers}{Edmonton, AB}
+      {Software Developer Intern}{January 2024 -- April 2024}
+      \resumeItemListStart
+        \resumeItem{Built responsive user-facing features for a cross-platform mobile application using \textbf{Dart} and \textbf{Flutter}.}
+        \resumeItem{Architected real-time synchronization of user inputs across web and mobile platforms using \textbf{Google Firebase Firestore}.}
+        \resumeItem{Collaborated with team members using \textbf{Git} to organize changes and assign tasks.}
+        \resumeItem{Used \textbf{Android Studio} to visualize and test the application on both \textbf{iOS} and \textbf{Android}.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Department of Civil and Environmental Engineering, University of Alberta}{Edmonton, AB}
+      {Part-time Research Assistant}{November 2024 -- June 2025}
+      \resumeItemListStart
+        \resumeItem{Developed automation scripts using \textbf{pyautocad} and \textbf{pyRevit} to streamline BIM workflows and data extraction processes.}
+        \resumeItem{Implemented Python-based automation for repetitive tasks in AutoCAD and Revit, reducing manual processing time.}
+        \resumeItem{Collaborated with researchers to analyze and manipulate BIM model data for construction and architectural research projects.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-19pt}
+% ---------- PROJECTS ----------
+\section{Projects}
+  \vspace{-5pt}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Optiver Realized Volatility Prediction} $|$ \emph{Python, Jupyter Notebook, Git}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a machine learning model to predict short-term volatility for hundreds of stocks across different sectors.}
+        \resumeItem{Conducted extensive feature engineering to improve accuracy.}
+        \resumeItem{Trained and evaluated \textbf{LightGBM} and neural network models using cross-validation.}
+        \resumeItem{Achieved root mean square percentage error as low as \textbf{0.22541}.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+    \resumeProjectHeading
+      {\textbf{CatchTheCode} $|$ \emph{Java, Kotlin, Android Studio, Firebase, Google Cloud Platform, Git}}{}
+      \resumeItemListStart
+        \resumeItem{Designed and developed an Android application for scanning QR codes and competing with online users; integrated ZXing for QR detection.}
+        \resumeItem{Implemented \textbf{Firebase} cloud storage for secure and scalable data handling.}
+        \resumeItem{Integrated \textbf{Google Maps API} for location-based services to locate and track nearby codes in real time.}
+      \resumeItemListEnd
+        \vspace{-13pt}
+    \resumeProjectHeading
+      {\textbf{Blog CMS REST API} $|$ \emph{Python, Django REST Framework, PostgreSQL, JWT, Swagger, Git}}{}
+      \resumeItemListStart
+        \resumeItem{Built a RESTful blog/CMS API with \textbf{Django REST Framework} featuring JWT authentication, role-based permissions, filtering, search, and pagination.}
+        \resumeItem{Designed 5 database models with \textbf{ForeignKey} and \textbf{ManyToMany} relationships, implementing a draft/published workflow for content management.}
+        \resumeItem{Developed custom permission classes ensuring only authors can modify their own posts and comments; used \textbf{select\_related}/\textbf{prefetch\_related} to optimize queries.}
+        \resumeItem{Wrote 48 automated tests covering models, API endpoints, authentication, and permission enforcement; integrated \textbf{Swagger/OpenAPI} documentation.}
+      \resumeItemListEnd
+        \vspace{-13pt}
+  \resumeSubHeadingListEnd
+\vspace{-10pt}
+% ---------- LANGUAGES ----------
+\section{Languages}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{English}{: Professional} \\
+     \textbf{Mandarin Chinese}{: Professional}
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+\end{document}
