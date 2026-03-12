@@ -35,7 +35,20 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
+Visit `http://localhost:8000/` for the web application UI.
 Visit `http://localhost:8000/api/docs/` for interactive Swagger documentation.
+
+## Web Application
+
+The project includes a React frontend (served by Django templates/static files) in `apps/web`.
+
+- URL: `/`
+- React SPA features:
+  - Account registration, JWT login/refresh/logout
+  - Profile read/update (`/api/auth/me/`)
+  - API workspace for all endpoints and methods
+  - Full CRUD support for posts, comments, categories, and tags
+  - Filtering/search/ordering/pagination via query parameters
 
 ## API Endpoints
 

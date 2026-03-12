@@ -4,6 +4,7 @@ from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("", include("apps.web.urls")),
     # API endpoints
     path("api/", include("apps.posts.urls")),
     path("api/", include("apps.comments.urls")),
